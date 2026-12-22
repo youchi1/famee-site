@@ -19,7 +19,7 @@ main[data-page="terms"] {
   --art: url(juggle.webp);
 }
 main[data-page="delete-account"] {
-  --art: url(love.webp);
+  --art: url(oops.webp);
   --paper: #f9e6df;
 }
 main[data-page="claim"] {
