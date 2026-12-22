@@ -389,25 +389,13 @@ details p {
   background: url(iphone.png) center / contain no-repeat;
   pointer-events: none;
 }
-.phone > img,
-.groceries::before {
+.phone > img {
   position: absolute;
   top: 1.52%;
   left: 3.8%;
   width: 92.25%;
   height: 96.97%;
   border-radius: 15.5% / 7.15%;
-}
-/* The store listing has a partial screen. Keep the original proportions
-   and continue the app background below the last complete aisle. */
-.groceries::before {
-  content: "";
-  background: #fcf6f1;
-}
-.groceries img {
-  height: auto;
-  border-radius: 18% 18% 0 0 / 11.6% 11.6% 0 0;
-  clip-path: polygon(5% 0, 100% 0, 100% 100%, 0 100%, 0 21%);
 }
 .pose {
   display: none;
