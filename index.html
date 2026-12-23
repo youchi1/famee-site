@@ -23,19 +23,31 @@
       property="og:image:alt"
       content="A felt family gathered around the Famee day planner"
     />
-    <link rel="icon" href="img/ember.svg" type="image/svg+xml" />
+    <link rel="icon" href="img/ember.svg?v=587b025b19" type="image/svg+xml" />
     <link
       rel="preload"
-      href="img/quicksand-bold.ttf"
+      href="img/quicksand-bold.ttf?v=587b025b19"
       as="font"
       type="font/ttf"
       crossorigin
     />
-    <link rel="stylesheet" href="img/home.css" />
-    <script defer src="img/menu.js"></script>
-    <script defer src="img/home.js"></script>
+    <link rel="preload" href="img/bubble.webp?v=587b025b19" as="image" type="image/webp" />
+    <link
+      rel="preload"
+      href="img/quicksand-medium.ttf?v=587b025b19"
+      as="font"
+      type="font/ttf"
+      crossorigin
+    />
+    <script>
+      document.documentElement.classList.add("interactive");
+    </script>
+    <link rel="stylesheet" href="img/home.css?v=587b025b19" />
+    <script defer src="img/menu.js?v=587b025b19"></script>
+    <script defer src="img/home.js?v=587b025b19"></script>
   </head>
   <body id="top">
+    <a class="skip" href="#main">Skip to content</a>
     <svg
       width="0"
       height="0"
@@ -46,7 +58,7 @@
       <defs>
         <clipPath id="window" clipPathUnits="objectBoundingBox">
           <path
-            d="M.27 0 C.16 .13 .1 .24 .075 .4 C.063 .61 .111 .75 .016 1 H1 V0Z"
+            d="M.27 0 C.16 .13 .0894 .22 .075 .4 C.0606 .58 .111 .75 .016 1 H1 V0Z"
           />
         </clipPath>
         <symbol id="apple" viewBox="0 0 24 24">
@@ -67,6 +79,20 @@
           />
           <path fill="#EA4335" d="m13.5 12 3.3 3.4-11.6 6.8c-.6.3-1.2.3-1.6 0Z" />
         </symbol>
+        <symbol id="face" viewBox="5 6 46 46">
+          <g transform="translate(20.25 17.74) rotate(14) translate(-54.5 -49)">
+            <rect x="48" y="40" width="13" height="18" rx="6.5" fill="#2b2420" />
+            <circle cx="52" cy="45" r="2" fill="#fff" />
+            <rect x="69" y="40" width="13" height="18" rx="6.5" fill="#2b2420" />
+            <circle cx="73" cy="45" r="2" fill="#fff" />
+            <path
+              d="M51.5 64 V65 A13.5 13.5 0 0 0 78.5 65 V64"
+              fill="none"
+              stroke="#5e3a1c"
+              stroke-width="3.5"
+            />
+          </g>
+        </symbol>
         <!-- Reicon start -->
         <symbol id="ri-Calendar" viewBox="0 0 24 24"><path d="M17 14C17.5523 14 18 13.5523 18 13C18 12.4477 17.5523 12 17 12C16.4477 12 16 12.4477 16 13C16 13.5523 16.4477 14 17 14Z" fill="currentColor"/><path d="M17 18C17.5523 18 18 17.5523 18 17C18 16.4477 17.5523 16 17 16C16.4477 16 16 16.4477 16 17C16 17.5523 16.4477 18 17 18Z" fill="currentColor"/><path d="M13 13C13 13.5523 12.5523 14 12 14C11.4477 14 11 13.5523 11 13C11 12.4477 11.4477 12 12 12C12.5523 12 13 12.4477 13 13Z" fill="currentColor"/><path d="M13 17C13 17.5523 12.5523 18 12 18C11.4477 18 11 17.5523 11 17C11 16.4477 11.4477 16 12 16C12.5523 16 13 16.4477 13 17Z" fill="currentColor"/><path d="M7 14C7.55229 14 8 13.5523 8 13C8 12.4477 7.55229 12 7 12C6.44772 12 6 12.4477 6 13C6 13.5523 6.44772 14 7 14Z" fill="currentColor"/><path d="M7 18C7.55229 18 8 17.5523 8 17C8 16.4477 7.55229 16 7 16C6.44772 16 6 16.4477 6 17C6 17.5523 6.44772 18 7 18Z" fill="currentColor"/><path fill-rule="evenodd" clip-rule="evenodd" d="M7 1.75C7.41421 1.75 7.75 2.08579 7.75 2.5V3.26272C8.412 3.24999 9.14133 3.24999 9.94346 3.25H14.0564C14.8586 3.24999 15.588 3.24999 16.25 3.26272V2.5C16.25 2.08579 16.5858 1.75 17 1.75C17.4142 1.75 17.75 2.08579 17.75 2.5V3.32709C18.0099 3.34691 18.2561 3.37182 18.489 3.40313C19.6614 3.56076 20.6104 3.89288 21.3588 4.64124C22.1071 5.38961 22.4392 6.33855 22.5969 7.51098C22.75 8.65018 22.75 10.1058 22.75 11.9435V14.0564C22.75 15.8941 22.75 17.3498 22.5969 18.489C22.4392 19.6614 22.1071 20.6104 21.3588 21.3588C20.6104 22.1071 19.6614 22.4392 18.489 22.5969C17.3498 22.75 15.8942 22.75 14.0565 22.75H9.94359C8.10585 22.75 6.65018 22.75 5.51098 22.5969C4.33856 22.4392 3.38961 22.1071 2.64124 21.3588C1.89288 20.6104 1.56076 19.6614 1.40314 18.489C1.24997 17.3498 1.24998 15.8942 1.25 14.0564V11.9436C1.24998 10.1058 1.24997 8.65019 1.40314 7.51098C1.56076 6.33855 1.89288 5.38961 2.64124 4.64124C3.38961 3.89288 4.33856 3.56076 5.51098 3.40313C5.7439 3.37182 5.99006 3.34691 6.25 3.32709V2.5C6.25 2.08579 6.58579 1.75 7 1.75ZM5.71085 4.88976C4.70476 5.02502 4.12511 5.27869 3.7019 5.7019C3.27869 6.12511 3.02502 6.70476 2.88976 7.71085C2.86685 7.88123 2.8477 8.06061 2.83168 8.25H21.1683C21.1523 8.06061 21.1331 7.88124 21.1102 7.71085C20.975 6.70476 20.7213 6.12511 20.2981 5.7019C19.8749 5.27869 19.2952 5.02502 18.2892 4.88976C17.2615 4.75159 15.9068 4.75 14 4.75H10C8.09318 4.75 6.73851 4.75159 5.71085 4.88976ZM2.75 12C2.75 11.146 2.75032 10.4027 2.76309 9.75H21.2369C21.2497 10.4027 21.25 11.146 21.25 12V14C21.25 15.9068 21.2484 17.2615 21.1102 18.2892C20.975 19.2952 20.7213 19.8749 20.2981 20.2981C19.8749 20.7213 19.2952 20.975 18.2892 21.1102C17.2615 21.2484 15.9068 21.25 14 21.25H10C8.09318 21.25 6.73851 21.2484 5.71085 21.1102C4.70476 20.975 4.12511 20.7213 3.7019 20.2981C3.27869 19.8749 3.02502 19.2952 2.88976 18.2892C2.75159 17.2615 2.75 15.9068 2.75 14V12Z" fill="currentColor"/></symbol>
         <symbol id="ri-Plus" viewBox="0 0 24 24"><path d="M11.25 20C11.25 20.4142 11.5858 20.75 12 20.75C12.4142 20.75 12.75 20.4142 12.75 20V12.75H20C20.4142 12.75 20.75 12.4142 20.75 12C20.75 11.5858 20.4142 11.25 20 11.25H12.75V4C12.75 3.58579 12.4142 3.25 12 3.25C11.5858 3.25 11.25 3.58579 11.25 4V11.25H4C3.58579 11.25 3.25 11.5858 3.25 12C3.25 12.4142 3.58579 12.75 4 12.75H11.25V20Z" fill="currentColor"/></symbol>
@@ -79,17 +105,35 @@
 <path d="M18.918 3.41406C19.2114 3.70644 19.2122 4.18132 18.9198 4.47472L15.731 7.67472C15.4386 7.96812 14.9637 7.96895 14.6703 7.67656C14.3769 7.38418 14.3761 6.90931 14.6685 6.61591L17.8573 3.41591C18.1497 3.1225 18.6246 3.12168 18.918 3.41406Z" fill="currentColor"/>
 <path d="M20.5868 6.14074C20.8792 5.84733 20.8784 5.37246 20.585 5.08008C20.2916 4.78769 19.8167 4.78852 19.5243 5.08192L16.3354 8.28192C16.0431 8.57532 16.0439 9.0502 16.3373 9.34258C16.6307 9.63496 17.1056 9.63414 17.398 9.34073L20.5868 6.14074Z" fill="currentColor"/></symbol>
         <symbol id="ri-BagSmile" viewBox="0 0 24 24"><path fill-rule="evenodd" clip-rule="evenodd" d="M12.0001 2.75C10.7574 2.75 9.75006 3.75736 9.75006 5V5.25447C10.1676 5.24999 10.6183 5.25 11.1053 5.25H12.8948C13.3819 5.25 13.8326 5.24999 14.2501 5.25447V5C14.2501 3.75736 13.2427 2.75 12.0001 2.75ZM15.7501 5.30694V5C15.7501 2.92893 14.0711 1.25 12.0001 1.25C9.929 1.25 8.25006 2.92893 8.25006 5V5.30694C8.11506 5.31679 7.98479 5.32834 7.85904 5.34189C6.98068 5.43657 6.24614 5.63489 5.59385 6.08197C5.3695 6.23574 5.15877 6.40849 4.96399 6.59833C4.39766 7.15027 4.05914 7.83166 3.79405 8.67439C3.53667 9.49258 3.32867 10.5327 3.06729 11.8396L3.04822 11.935C2.67158 13.8181 2.37478 15.302 2.28954 16.484C2.20244 17.6916 2.32415 18.7075 2.89619 19.588C3.08705 19.8817 3.30982 20.1534 3.56044 20.3982C4.31157 21.1318 5.28392 21.4504 6.48518 21.6018C7.66087 21.75 9.17418 21.75 11.0946 21.75H12.9055C14.826 21.75 16.3393 21.75 17.5149 21.6018C18.7162 21.4504 19.6886 21.1318 20.4397 20.3982C20.6903 20.1534 20.9131 19.8817 21.1039 19.588C21.676 18.7075 21.7977 17.6916 21.7106 16.484C21.6254 15.3021 21.3286 13.8182 20.9519 11.9351L20.9328 11.8396C20.6715 10.5327 20.4635 9.49259 20.2061 8.67439C19.941 7.83166 19.6025 7.15027 19.0361 6.59833C18.8414 6.40849 18.6306 6.23574 18.4063 6.08197C17.754 5.63489 17.0194 5.43657 16.1411 5.34189C16.0153 5.32834 15.8851 5.31679 15.7501 5.30694ZM8.01978 6.83326C7.27307 6.91374 6.81176 7.06572 6.44188 7.31924C6.28838 7.42445 6.1442 7.54265 6.01093 7.67254C5.68979 7.98552 5.45028 8.40807 5.22492 9.12449C4.99463 9.85661 4.80147 10.8172 4.52967 12.1762C4.14013 14.1239 3.8633 15.5153 3.78565 16.5919C3.70906 17.6538 3.83838 18.2849 4.15401 18.7707C4.2846 18.9717 4.43702 19.1576 4.60849 19.3251C5.02293 19.7298 5.61646 19.9804 6.67278 20.1136C7.74368 20.2486 9.1623 20.25 11.1486 20.25H12.8515C14.8378 20.25 16.2564 20.2486 17.3273 20.1136C18.3837 19.9804 18.9772 19.7298 19.3916 19.3251C19.5631 19.1576 19.7155 18.9717 19.8461 18.7707C20.1617 18.2849 20.2911 17.6538 20.2145 16.5919C20.1368 15.5153 19.86 14.1239 19.4705 12.1762C19.1987 10.8173 19.0055 9.85661 18.7752 9.12449C18.5498 8.40807 18.3103 7.98552 17.9892 7.67254C17.8559 7.54265 17.7118 7.42445 17.5582 7.31924C17.1884 7.06572 16.7271 6.91374 15.9803 6.83326C15.2173 6.75101 14.2374 6.75 12.8515 6.75H11.1486C9.76271 6.75 8.78285 6.75101 8.01978 6.83326ZM8.92103 14.2929C9.31156 14.1548 9.74006 14.3595 9.87809 14.7501C10.1873 15.625 11.0218 16.25 12.0003 16.25C12.9787 16.25 13.8132 15.625 14.1224 14.7501C14.2605 14.3595 14.6889 14.1548 15.0795 14.2929C15.47 14.4309 15.6747 14.8594 15.5367 15.2499C15.0222 16.7054 13.6342 17.75 12.0003 17.75C10.3663 17.75 8.97827 16.7054 8.46383 15.2499C8.3258 14.8594 8.53049 14.4309 8.92103 14.2929Z" fill="currentColor"/></symbol>
+        <symbol id="ri-Download" viewBox="0 0 24 24"><path fill-rule="evenodd" clip-rule="evenodd" d="M12 1.25C12.4142 1.25 12.75 1.58579 12.75 2V12.9726L14.4306 11.0119C14.7001 10.6974 15.1736 10.661 15.4881 10.9306C15.8026 11.2001 15.839 11.6736 15.5694 11.9881L12.5694 15.4881C12.427 15.6543 12.2189 15.75 12 15.75C11.7811 15.75 11.573 15.6543 11.4306 15.4881L8.43056 11.9881C8.16099 11.6736 8.19741 11.2001 8.51191 10.9306C8.8264 10.661 9.29988 10.6974 9.56944 11.0119L11.25 12.9726V2C11.25 1.58579 11.5858 1.25 12 1.25ZM6.99583 8.25196C7.41003 8.24966 7.74768 8.58357 7.74999 8.99778C7.7523 9.41199 7.41838 9.74964 7.00418 9.75194C5.91068 9.75803 5.1356 9.78643 4.54735 9.89448C3.98054 9.99859 3.65246 10.1658 3.40901 10.4092C3.13225 10.686 2.9518 11.0746 2.85315 11.8083C2.75159 12.5637 2.75 13.5648 2.75 15.0002V16.0002C2.75 17.4356 2.75159 18.4367 2.85315 19.1921C2.9518 19.9259 3.13225 20.3144 3.40901 20.5912C3.68577 20.868 4.07435 21.0484 4.80812 21.1471C5.56347 21.2486 6.56458 21.2502 8 21.2502H16C17.4354 21.2502 18.4365 21.2486 19.1919 21.1471C19.9257 21.0484 20.3142 20.868 20.591 20.5912C20.8678 20.3144 21.0482 19.9259 21.1469 19.1921C21.2484 18.4367 21.25 17.4356 21.25 16.0002V15.0002C21.25 13.5648 21.2484 12.5637 21.1469 11.8083C21.0482 11.0746 20.8678 10.686 20.591 10.4092C20.3475 10.1658 20.0195 9.99859 19.4527 9.89448C18.8644 9.78643 18.0893 9.75803 16.9958 9.75194C16.5816 9.74964 16.2477 9.41199 16.25 8.99778C16.2523 8.58357 16.59 8.24966 17.0042 8.25196C18.0857 8.25799 18.9871 8.28387 19.7236 8.41916C20.4816 8.55839 21.1267 8.82364 21.6517 9.34857C22.2536 9.95048 22.5125 10.7084 22.6335 11.6085C22.75 12.4754 22.75 13.5778 22.75 14.9453V16.0551C22.75 17.4227 22.75 18.525 22.6335 19.392C22.5125 20.2921 22.2536 21.0499 21.6517 21.6519C21.0497 22.2538 20.2919 22.5127 19.3918 22.6337C18.5248 22.7503 17.4225 22.7502 16.0549 22.7502H7.94513C6.57754 22.7502 5.47522 22.7503 4.60825 22.6337C3.70814 22.5127 2.95027 22.2538 2.34835 21.6519C1.74643 21.0499 1.48754 20.2921 1.36652 19.392C1.24996 18.525 1.24998 17.4227 1.25 16.0551V14.9453C1.24998 13.5778 1.24996 12.4754 1.36652 11.6085C1.48754 10.7084 1.74643 9.95048 2.34835 9.34857C2.87328 8.82363 3.51835 8.55839 4.27635 8.41916C5.01291 8.28387 5.9143 8.25798 6.99583 8.25196Z" fill="currentColor"/></symbol>
+        <symbol id="ri-Menu" viewBox="0 0 24 24"><path fill-rule="evenodd" clip-rule="evenodd" d="M20.75 7C20.75 7.41421 20.4142 7.75 20 7.75L4 7.75C3.58579 7.75 3.25 7.41421 3.25 7C3.25 6.58579 3.58579 6.25 4 6.25L20 6.25C20.4142 6.25 20.75 6.58579 20.75 7Z" fill="currentColor"/><path fill-rule="evenodd" clip-rule="evenodd" d="M20.75 12C20.75 12.4142 20.4142 12.75 20 12.75L4 12.75C3.58579 12.75 3.25 12.4142 3.25 12C3.25 11.5858 3.58579 11.25 4 11.25L20 11.25C20.4142 11.25 20.75 11.5858 20.75 12Z" fill="currentColor"/><path fill-rule="evenodd" clip-rule="evenodd" d="M20.75 17C20.75 17.4142 20.4142 17.75 20 17.75L4 17.75C3.58579 17.75 3.25 17.4142 3.25 17C3.25 16.5858 3.58579 16.25 4 16.25L20 16.25C20.4142 16.25 20.75 16.5858 20.75 17Z" fill="currentColor"/></symbol>
+        <symbol id="ri-X" viewBox="0 0 24 24"><path d="M18.4697 19.5303C18.7626 19.8232 19.2374 19.8232 19.5303 19.5303C19.8232 19.2374 19.8232 18.7626 19.5303 18.4697L13.0607 12L19.5303 5.53033C19.8232 5.23744 19.8232 4.76256 19.5303 4.46967C19.2374 4.17678 18.7626 4.17678 18.4697 4.46967L12 10.9393L5.53033 4.46967C5.23744 4.17678 4.76256 4.17678 4.46967 4.46967C4.17678 4.76256 4.17678 5.23744 4.46967 5.53033L10.9393 12L4.46967 18.4697C4.17678 18.7626 4.17678 19.2374 4.46967 19.5303C4.76256 19.8232 5.23744 19.8232 5.53033 19.5303L12 13.0607L18.4697 19.5303Z" fill="currentColor"/></symbol>
         <!-- Reicon end -->
       </defs>
     </svg>
-    <noscript>
-      <nav class="wrap fallback" aria-label="Site navigation">
-        <a href="#top">Famee</a>
+    <header class="wrap">
+      <a class="brand" href="#top" aria-label="Famee home"
+        ><svg aria-hidden="true"><use href="#face" /></svg>famee</a
+      >
+      <nav id="navigation" aria-label="Site navigation">
         <a href="#features">Features</a>
+        <a href="#ember">Meet Ember</a>
         <a href="#questions">FAQ</a>
-        <a href="#download">Get Famee</a>
+        <a href="support/">Support</a>
       </nav>
-    </noscript>
+      <a class="download" href="#download"
+        >Get Famee <svg aria-hidden="true"><use href="#ri-Download" /></svg
+      ></a>
+      <button
+        class="menu"
+        aria-label="Menu"
+        aria-expanded="false"
+        aria-controls="navigation"
+      >
+        <svg aria-hidden="true"><use href="#ri-Menu" /></svg>
+        <svg aria-hidden="true"><use href="#ri-X" /></svg>
+      </button>
+    </header>
     <main id="main">
       <section class="hero" aria-labelledby="headline">
         <div class="wrap">
@@ -104,8 +148,9 @@
               ></span>
             </h1>
             <p>
-              Famee brings your family’s calendar, chores, shopping lists and
-              meals together, so no one has to remember it all.
+              Just tell Ember, your family’s AI assistant. It fills the
+              calendar, assigns chores, plans meals and writes the shopping
+              list.
             </p>
             <div class="stores">
               <a href="https://apps.apple.com/app/id6804414986"
@@ -120,11 +165,14 @@
             <p class="plan">One subscription for the whole family.</p>
           </div>
         </div>
+        <button class="says" type="button">
+          <span>Snap the school flyer. I’ll add the dates.</span>
+        </button>
         <div class="room">
           <div class="scene">
             <img
               class="family"
-              src="img/room.webp"
+              src="img/room.webp?v=587b025b19"
               width="1750"
               height="1530"
               fetchpriority="high"
@@ -132,7 +180,7 @@
             />
             <img
               class="today"
-              src="img/day.webp"
+              src="img/day.webp?v=587b025b19"
               width="860"
               height="1869"
               fetchpriority="high"
@@ -141,186 +189,145 @@
           </div>
         </div>
       </section>
-      <section class="tour wrap" id="features" aria-labelledby="tour-title">
-        <div class="topics">
-          <h2 id="tour-title">What’s on this week?</h2>
-          <div class="choices">
-            <details open>
-              <summary>
-                <svg aria-hidden="true"><use href="#ri-Calendar" /></svg>
-                Shared calendar
-                <svg class="expand" aria-hidden="true">
-                  <use href="#ri-Plus" />
-                </svg>
-                <svg class="collapse" aria-hidden="true">
-                  <use href="#ri-Minus" />
-                </svg>
-              </summary>
-              <p>
-                See who’s free for pickup at a glance. Each person has a color,
-                and you can bring in the Google and iCloud calendars you choose.
-              </p>
-              <div class="phone">
-                <img
-                  src="img/calendar.webp"
-                  width="660"
-                  height="1434"
-                  loading="lazy"
-                  alt="Family calendar with Mia’s and Diego’s schedules side by side."
-                />
-              </div>
-              <img
-                class="pose"
-                src="img/wave-hello.webp"
-                loading="lazy"
-                alt=""
-              />
-            </details>
-            <details>
-              <summary>
-                <svg aria-hidden="true"><use href="#ri-CheckSquare" /></svg>
-                Tasks and chores
-                <svg class="expand" aria-hidden="true">
-                  <use href="#ri-Plus" />
-                </svg>
-                <svg class="collapse" aria-hidden="true">
-                  <use href="#ri-Minus" />
-                </svg>
-              </summary>
-              <p>
-                Give Ava the evening cat feed and set it to repeat. Everyone can
-                see whose turn it is and whether it’s done.
-              </p>
-              <div class="phone">
-                <img
-                  src="img/tasks.webp"
-                  width="660"
-                  height="1434"
-                  loading="lazy"
-                  alt="Shared task list showing due dates, assigned family members and repeating chores."
-                />
-              </div>
-              <img class="pose" src="img/sweep.webp" loading="lazy" alt="" />
-            </details>
-            <details>
-              <summary>
-                <svg aria-hidden="true"><use href="#ri-ChefHat2" /></svg>
-                Meal planning
-                <svg class="expand" aria-hidden="true">
-                  <use href="#ri-Plus" />
-                </svg>
-                <svg class="collapse" aria-hidden="true">
-                  <use href="#ri-Minus" />
-                </svg>
-              </summary>
-              <p>
-                Pick a recipe for Thursday, leave Friday for leftovers, and let
-                everyone see what’s for dinner before they ask.
-              </p>
-              <div class="phone">
-                <img
-                  src="img/meals.webp"
-                  width="660"
-                  height="1434"
-                  loading="lazy"
-                  alt="A weekly meal plan with photos of planned breakfasts, lunches and dinners."
-                />
-              </div>
-              <img class="pose" src="img/chef.webp" loading="lazy" alt="" />
-            </details>
-            <details>
-              <summary>
-                <svg aria-hidden="true"><use href="#ri-ForkKnife" /></svg>
-                Recipes
-                <svg class="expand" aria-hidden="true">
-                  <use href="#ri-Plus" />
-                </svg>
-                <svg class="collapse" aria-hidden="true">
-                  <use href="#ri-Minus" />
-                </svg>
-              </summary>
-              <p>
-                Save the salmon recipe everyone loved. Next time, whoever’s
-                cooking can find the ingredients and steps in the family cookbook.
-              </p>
-              <div class="phone">
-                <img
-                  src="img/recipes.webp"
-                  width="660"
-                  height="1434"
-                  loading="lazy"
-                  alt="Honey teriyaki salmon recipe with ingredients and an option to add them to a list."
-                />
-              </div>
-              <img class="pose" src="img/love.webp" loading="lazy" alt="" />
-            </details>
-            <details>
-              <summary>
-                <svg aria-hidden="true"><use href="#ri-BagSmile" /></svg>
-                Shopping lists
-                <svg class="expand" aria-hidden="true">
-                  <use href="#ri-Plus" />
-                </svg>
-                <svg class="collapse" aria-hidden="true">
-                  <use href="#ri-Minus" />
-                </svg>
-              </summary>
-              <p>
-                Add ingredients straight from a recipe. Everyone can add items and
-                check them off the same list, even from different aisles.
-              </p>
-              <div class="phone">
-                <img
-                  src="img/lists-max.webp"
-                  width="660"
-                  height="1434"
-                  loading="lazy"
-                  alt="Shared Groceries list with strawberries, avocados, eggs and salmon grouped by aisle."
-                />
-              </div>
-              <img class="pose" src="img/juggle.webp" loading="lazy" alt="" />
-            </details>
-          </div>
+      <section id="ember" class="day" aria-labelledby="ember-title">
+        <div class="lead wrap">
+          <h2 id="ember-title">Say it once.<br />Ember does the rest.</h2>
+          <p>
+            Ember is the AI assistant inside Famee. Type, talk or send a photo,
+            and it goes where your whole family can see it. This is one day with
+            the Riveras.
+          </p>
         </div>
-      </section>
-      <section id="ember" class="ember" aria-labelledby="ember-title">
-        <div class="wrap">
-          <div class="story">
-            <img
-              src="img/photo-snap.webp"
-              width="330"
-              height="262"
-              loading="lazy"
-              alt=""
-            />
-            <h2 id="ember-title">One school flyer.<br />Three dates sorted.</h2>
-            <p>
-              Meet Ember, Famee’s optional AI assistant. Send a photo of the
-              school flyer and ask Ember to add the dates to Ava’s calendar.
+        <ol class="hours wrap">
+        <li class="moment" data-scene="1">
+          <div class="words">
+            <p class="when"><time>7:40 am</time> School run</p>
+            <h3>“Add these to our calendar for Ava.”</h3>
+            <p class="reply">
+              <img src="img/idle.webp?v=587b025b19" width="196" height="217" loading="lazy" alt="Ember:" />
+              <span>All set for Ava. Reminders are on, and I didn’t forget the volcano.</span>
             </p>
             <p>
-              Now the whole family knows when to pack a lunch and when to bring
-              the volcano.
+              Mia sends one photo of the school flyer. Ember reads it and adds
+              all three dates.
             </p>
           </div>
-          <figure>
-            <img
-              src="img/flyer.webp"
-              loading="lazy"
-              width="640"
-              height="480"
-              alt="Maple Elementary flyer for the science fair on the 16th, picture day on the 17th and the science museum trip on the 22nd."
-            />
+          <figure class="shot">
+            <img class="sun" src="img/sun.webp?v=587b025b19" width="900" height="900" loading="lazy" alt="" />
             <div class="phone">
-              <img
-                src="img/assistant.webp"
-                width="660"
-                height="1434"
-                loading="lazy"
-                alt="Ember creates all three calendar events from the flyer and confirms reminders are on."
-              />
+              <img src="img/assistant.webp?v=587b025b19" width="1100" height="2390" loading="lazy" alt="Ember creates all three calendar events from the flyer and confirms reminders are on." />
             </div>
+            <img class="pose" src="img/photo-snap.webp?v=587b025b19" width="480" height="391" style="--w: 480; --x: 275; --y: 80" loading="lazy" alt="" />
           </figure>
+        </li>
+        <li class="moment" data-scene="2" id="features">
+          <div class="words">
+            <p class="when"><time>9:15 am</time> Shared calendar</p>
+            <h3>“Lunch with Grandma at 11, me and Diego.”</h3>
+            <p class="reply">
+              <img src="img/idle.webp?v=587b025b19" width="196" height="217" loading="lazy" alt="Ember:" />
+              <span>It’s on both your calendars. I’ll remind you 30 minutes before.</span>
+            </p>
+            <p>
+              Everyone’s day sits side by side, in color. Keep the calendars you
+              already use and Famee stays in step with them.
+            </p>
+            <p class="works">
+              <img src="img/google-calendar.webp?v=587b025b19" width="48" height="48" loading="lazy" alt="" />
+              <img src="img/icloud-calendar.webp?v=587b025b19" width="48" height="48" loading="lazy" alt="" />
+              Two-way sync with Google and iCloud
+            </p>
+          </div>
+          <figure class="shot">
+            <img class="sun" src="img/sun.webp?v=587b025b19" width="900" height="900" loading="lazy" alt="" />
+            <div class="phone">
+              <img src="img/calendar.webp?v=587b025b19" width="1100" height="2390" loading="lazy" alt="Family calendar with Mia’s and Diego’s schedules side by side. Lunch with Grandma is at 11 on both." />
+            </div>
+            <img class="pose" src="img/wave-hello.webp?v=587b025b19" width="626" height="436" style="--w: 626; --x: 307; --y: 173" loading="lazy" alt="" />
+          </figure>
+        </li>
+        <li class="moment" data-scene="3">
+          <div class="words">
+            <p class="when"><time>3:30 pm</time> Tasks and chores</p>
+            <h3>“Ava feeds the cat every day at six.”</h3>
+            <p class="reply">
+              <img src="img/idle.webp?v=587b025b19" width="196" height="217" loading="lazy" alt="Ember:" />
+              <span>Ava’s on cat duty. I’ll nudge her at six.</span>
+            </p>
+            <p>
+              Chores repeat by themselves and always have a name on them. You see
+              when they’re done, so you can stop asking.
+            </p>
+          </div>
+          <figure class="shot">
+            <img class="sun" src="img/sun.webp?v=587b025b19" width="900" height="900" loading="lazy" alt="" />
+            <div class="phone">
+              <img src="img/tasks.webp?v=587b025b19" width="1100" height="2390" loading="lazy" alt="Shared task list. Feed the cat is at the top, daily at 6 PM, assigned to Ava." />
+            </div>
+            <img class="pose" src="img/bell-ring.webp?v=587b025b19" width="749" height="411" style="--w: 749; --x: 297; --y: 178" loading="lazy" alt="" />
+          </figure>
+        </li>
+        <li class="moment" data-scene="4">
+          <div class="words">
+            <p class="when"><time>5:45 pm</time> Meals and recipes</p>
+            <h3>“Salmon for dinner on Thursday.”</h3>
+            <p class="reply">
+              <img src="img/idle.webp?v=587b025b19" width="196" height="217" loading="lazy" alt="Ember:" />
+              <span>Honey teriyaki, from your cookbook. It’s on Thursday’s plan.</span>
+            </p>
+            <p>
+              Your family’s recipes and the week’s meals live together. Tap a
+              planned dinner and the recipe is right there.
+            </p>
+          </div>
+          <figure class="shot">
+            <img class="sun" src="img/sun.webp?v=587b025b19" width="900" height="900" loading="lazy" alt="" />
+            <div class="phone">
+              <img src="img/meals.webp?v=587b025b19" width="1100" height="2390" loading="lazy" alt="A weekly meal plan. Thursday’s dinner is honey teriyaki salmon." />
+            </div>
+            <div class="phone second">
+              <img src="img/recipes.webp?v=587b025b19" width="1100" height="2390" loading="lazy" alt="The honey teriyaki salmon recipe with its ingredients." />
+            </div>
+            <img class="pose" src="img/chef.webp?v=587b025b19" width="422" height="761" style="--w: 422; --x: 230; --y: 338" loading="lazy" alt="" />
+          </figure>
+        </li>
+        <li class="moment" data-scene="5">
+          <div class="words">
+            <p class="when"><time>8:20 pm</time> Shopping lists</p>
+            <h3>“We’re out of milk. And get what we need for the salmon.”</h3>
+            <p class="reply">
+              <img src="img/idle.webp?v=587b025b19" width="196" height="217" loading="lazy" alt="Ember:" />
+              <span>Milk and four salmon fillets are on the list.</span>
+            </p>
+            <p>
+              Planned meals fill the list for you. One tap, or one word to
+              Ember, adds every ingredient, sorted by aisle and scaled to your
+              family.
+            </p>
+          </div>
+          <figure class="shot">
+            <img class="sun" src="img/sun.webp?v=587b025b19" width="900" height="900" loading="lazy" alt="" />
+            <div class="phone">
+              <img src="img/lists-max.webp?v=587b025b19" width="1100" height="2390" loading="lazy" alt="Shared Groceries list grouped by aisle, with whole milk and four salmon fillets." />
+            </div>
+            <img class="pose" src="img/juggle.webp?v=587b025b19" width="676" height="446" style="--w: 676; --x: 341; --y: 278" loading="lazy" alt="" />
+          </figure>
+        </li>
+        </ol>
+      </section>
+      <section class="night" id="download" aria-labelledby="download-title">
+        <img class="moon" src="img/moon.webp?v=587b025b19" width="840" height="840" loading="lazy" alt="Ember asleep as a felt moon" />
+        <h2 id="download-title">Nothing left to remember.</h2>
+        <p>Get Famee for your family. One subscription covers everyone.</p>
+        <div class="stores">
+          <a href="https://apps.apple.com/app/id6804414986"
+            ><svg aria-hidden="true"><use href="#apple" /></svg
+            ><span><small>Download on the</small>App Store</span></a
+          >
+          <a href="https://play.google.com/store/apps/details?id=com.famee"
+            ><svg aria-hidden="true"><use href="#play" /></svg
+            ><span><small>Get it on</small>Google Play</span></a
+          >
         </div>
       </section>
       <section class="faq wrap" id="questions" aria-labelledby="faq-title">
@@ -361,6 +368,22 @@
           </details>
           <details>
             <summary>
+              What happens to what we tell Ember?
+              <svg class="expand" aria-hidden="true"><use href="#ri-Plus" /></svg>
+              <svg class="collapse" aria-hidden="true">
+                <use href="#ri-Minus" />
+              </svg>
+            </summary>
+            <p>
+              Famee sends your request only to AI providers that agreed not to
+              store it afterwards and not to train on it.
+              <a href="https://famee.app/privacy/"
+                >Read the privacy policy.</a
+              >
+            </p>
+          </details>
+          <details>
+            <summary>
               Can we use Famee without AI?
               <svg class="expand" aria-hidden="true"><use href="#ri-Plus" /></svg>
               <svg class="collapse" aria-hidden="true">
@@ -370,9 +393,6 @@
             <p>
               Yes. You can add plans, tasks, lists and recipes by hand. Ember is
               there when you want help.
-              <a href="https://famee.app/privacy/"
-                >Read how Famee handles your data.</a
-              >
             </p>
           </details>
           <details>
@@ -404,27 +424,7 @@
           </details>
         </div>
       </section>
-      <section class="closing" id="download" aria-labelledby="download-title">
-        <img
-          src="img/cheer.webp"
-          width="298"
-          height="330"
-          alt=""
-          loading="lazy"
-        />
-        <h2 id="download-title">Get Famee for your family</h2>
-        <p>One subscription covers everyone.</p>
-        <div class="stores">
-          <a href="https://apps.apple.com/app/id6804414986"
-            ><svg aria-hidden="true"><use href="#apple" /></svg
-            ><span><small>Download on the</small>App Store</span></a
-          >
-          <a href="https://play.google.com/store/apps/details?id=com.famee"
-            ><svg aria-hidden="true"><use href="#play" /></svg
-            ><span><small>Get it on</small>Google Play</span></a
-          >
-        </div>
-      </section>
+      <img class="yarn" src="img/yarn.webp?v=587b025b19" width="200" height="200" alt="" hidden />
     </main>
     <noscript>
     <footer class="wrap">

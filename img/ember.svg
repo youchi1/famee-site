@@ -2,6 +2,6 @@
   <!-- Ember idle, ember.tsx 130x108 stage units, 14deg tilt. Optically centered by eye:
        the box sits 0.74 units right of center and 0.90 units below center, so the heavy
        eyes do not make the face read high. notification-icon.svg keeps its own offset. -->
-  <rect width="57.82" height="57.82" fill="#FBF6F0"/>
+  <rect width="57.82" height="57.82" rx="13.5" fill="#FBF6F0"/>
   <g transform="translate(20.25 17.74) rotate(14) translate(-54.5 -49)"><rect x="48" y="40" width="13" height="18" rx="6.5" fill="#2b2420"/><circle cx="52" cy="45" r="2" fill="#fff"/><rect x="69" y="40" width="13" height="18" rx="6.5" fill="#2b2420"/><circle cx="73" cy="45" r="2" fill="#fff"/><path d="M51.5 64 V65 A13.5 13.5 0 0 0 78.5 65 V64" fill="none" stroke="#5e3a1c" stroke-width="3"/></g>
 </svg>

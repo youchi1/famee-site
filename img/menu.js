@@ -12,7 +12,9 @@ const site =
 document.body.id = "top";
 main.id = "main";
 main.querySelector(":scope > nav")?.remove();
-document.body.insertAdjacentHTML(
+// The home page has its header in the HTML, so it shows with the first paint.
+if (!isHome)
+  document.body.insertAdjacentHTML(
   "afterbegin",
   `
     <a class="skip" href="#main">Skip to content</a>
@@ -54,7 +56,6 @@ document.body.insertAdjacentHTML(
       ></a>
       <button
         class="menu"
-        hidden
         aria-label="Menu"
         aria-expanded="false"
         aria-controls="navigation"
@@ -168,7 +169,6 @@ function setMenu(open) {
   nav.classList.toggle("open", open);
 }
 
-menu.hidden = false;
 menu.addEventListener("click", () => {
   const opening = !nav.classList.contains("open");
   setMenu(opening);

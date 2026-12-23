@@ -1,8 +1,8 @@
-@import url("home.css");
+@import url("home.css?v=587b025b19");
 
 /* The published documents keep their own text, links and heading hierarchy. */
 main {
-  --art: url(wave-hello.webp);
+  --art: url("wave-hello.webp?v=587b025b19");
   --paper: var(--sky);
   --column: 46rem;
   font-size: clamp(1rem, 1.35vw, 1.14rem);
@@ -12,18 +12,18 @@ main {
   border-bottom: 1px solid var(--line);
 }
 main[data-page="privacy"] {
-  --art: url(love.webp);
+  --art: url("love.webp?v=587b025b19");
   --paper: #ffecd7;
 }
 main[data-page="terms"] {
-  --art: url(juggle.webp);
+  --art: url("juggle.webp?v=587b025b19");
 }
 main[data-page="delete-account"] {
-  --art: url(oops.webp);
+  --art: url("oops.webp?v=587b025b19");
   --paper: #f9e6df;
 }
 main[data-page="claim"] {
-  --art: url(cheer.webp);
+  --art: url("cheer.webp?v=587b025b19");
   --paper: #ffecd7;
 }
 main > header {
