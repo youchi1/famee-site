@@ -42,6 +42,10 @@ const props = [];
 // Loaded and decoded ahead, or a screen is blank for a moment when it first shows.
 function ready(img) {
   img.loading = "eager";
+  return steady(img);
+}
+// Drawn together with the rest, never a moment later: Safari would blink.
+function steady(img) {
   img.decoding = "sync";
   return img;
 }
@@ -49,8 +53,10 @@ const scenes = moments.map((moment, i) => {
   const screen = ready(moment.querySelector(".phone img").cloneNode());
   screens.append(screen);
   const extra = [...moment.querySelectorAll(".pose")].map((img) =>
-    img.cloneNode(),
+    steady(img.cloneNode()),
   );
+  // The small Ember next to the answer.
+  steady(moment.querySelector(".reply img"));
   props.push(...extra);
   return [screen, ...extra, words[i]];
 });
@@ -530,15 +536,18 @@ function scene(top) {
 // Safari on iOS keeps a colored strip behind its bars for as long as the pinned
 // element that it found there exists. Fresh shells make it look again.
 const safari = CSS.supports("-webkit-touch-callout", "none");
-function letGo() {
+function letGo(part) {
   const renew = (old) => {
     const shell = old.cloneNode(false);
     shell.append(...old.childNodes);
     old.replaceWith(shell);
     return shell;
   };
-  stage = renew(stage);
   orb = renew(orb);
+  // The rest only between the day and the night: Ember and the device can blink
+  // when they are rebuilt while somebody looks at them.
+  if (part === "sun") return;
+  if (part === "out") stage = renew(stage);
   words.forEach((block, i) => {
     words[i] = renew(block);
     scenes[i][scenes[i].length - 1] = words[i];
@@ -598,7 +607,7 @@ function roll() {
   const past = narrow.matches && top > map.stops.at(-1) + 1;
   if (root.classList.contains("past") !== past) {
     root.classList.toggle("past", past);
-    if (safari) letGo();
+    if (safari) letGo(past ? "out" : "in");
   }
   root.classList.toggle(
     "held",
@@ -617,7 +626,7 @@ function roll() {
     root.dataset.sky = now;
     // The sun and the night are at the edge here, so Safari misses the new color.
     if (safari && now === "5")
-      setTimeout(() => root.dataset.sky === "5" && letGo(), 1000);
+      setTimeout(() => root.dataset.sky === "5" && letGo("sun"), 1000);
   }
   if (still) return;
   if (!narrow.matches) {

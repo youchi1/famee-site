@@ -1,18 +1,18 @@
 @font-face {
   font-family: Quicksand;
-  src: url("quicksand-medium.ttf?v=2c7e3ed4e7") format("truetype");
+  src: url("quicksand-medium.ttf?v=8940a45ff1") format("truetype");
   font-weight: 500;
   font-display: swap;
 }
 @font-face {
   font-family: Quicksand;
-  src: url("quicksand-bold.ttf?v=2c7e3ed4e7") format("truetype");
+  src: url("quicksand-bold.ttf?v=8940a45ff1") format("truetype");
   font-weight: 700;
   font-display: swap;
 }
 :root {
   --ink: #2b2420;
-  --text: #574e47;
+  --text: #51483f;
   --muted: #706359;
   --base: #fffcf7;
   --sky: #d7ecf6;
@@ -297,7 +297,7 @@ p {
   inset: 0;
   z-index: -1;
   content: "";
-  background: url("bubble.webp?v=2c7e3ed4e7") center / 100% 100% no-repeat;
+  background: url("bubble.webp?v=8940a45ff1") center / 100% 100% no-repeat;
   filter: drop-shadow(0 0.5rem 0.55rem #2b4a5a40);
 }
 .scene {
@@ -796,7 +796,7 @@ main[data-scene="4"] {
 main[data-scene="5"] {
   background: #c5b3d9;
 }
-.day p {
+.day .when {
   color: var(--ink);
 }
 .lead {
@@ -919,7 +919,7 @@ main[data-scene="5"] {
   position: absolute;
   inset: 0;
   content: "";
-  background: url("device.webp?v=2c7e3ed4e7") center / contain no-repeat;
+  background: url("device.webp?v=8940a45ff1") center / contain no-repeat;
   pointer-events: none;
 }
 /* A solid screen, so nothing shows through while two images cross-fade. */
@@ -981,7 +981,7 @@ main[data-scene="5"] {
 .stage .screens > img:not(.frame) {
   will-change: opacity;
   /* Not zero: Safari draws a fully clear image only when it is needed, which is too late. */
-  opacity: 0.01;
+  opacity: 0.001;
   transition: opacity 0.5s ease;
 }
 .stage .screens > img.on:not(.frame) {
@@ -1011,7 +1011,10 @@ main[data-scene="5"] {
   width: calc(var(--w) * var(--face));
   height: auto;
   margin: calc(var(--y) * var(--face) * -1) 0 0 calc(var(--x) * var(--face) * -1);
-  opacity: 0;
+  /* A layer that stays. Without it, Safari drops the layer when the move ends and
+     draws the picture again, which shows as a blink on a phone. */
+  will-change: transform, opacity;
+  opacity: 0.001;
   transform: translate(var(--to-x), var(--to-y)) scale(0.7);
   transform-origin: calc(var(--x) * var(--face)) calc(var(--y) * var(--face));
   transition:
