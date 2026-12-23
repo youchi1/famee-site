@@ -1,18 +1,19 @@
 @font-face {
   font-family: Quicksand;
-  src: url("quicksand-medium.ttf?v=587b025b19") format("truetype");
+  src: url("quicksand-medium.ttf?v=2c7e3ed4e7") format("truetype");
   font-weight: 500;
   font-display: swap;
 }
 @font-face {
   font-family: Quicksand;
-  src: url("quicksand-bold.ttf?v=587b025b19") format("truetype");
+  src: url("quicksand-bold.ttf?v=2c7e3ed4e7") format("truetype");
   font-weight: 700;
   font-display: swap;
 }
 :root {
   --ink: #2b2420;
   --text: #574e47;
+  --muted: #706359;
   --base: #fffcf7;
   --sky: #d7ecf6;
   --honey: #ee913b;
@@ -296,7 +297,7 @@ p {
   inset: 0;
   z-index: -1;
   content: "";
-  background: url("bubble.webp?v=587b025b19") center / 100% 100% no-repeat;
+  background: url("bubble.webp?v=2c7e3ed4e7") center / 100% 100% no-repeat;
   filter: drop-shadow(0 0.5rem 0.55rem #2b4a5a40);
 }
 .scene {
@@ -851,6 +852,7 @@ main[data-scene="5"] {
   flex: 1 1 50%;
 }
 .when time {
+  color: var(--muted);
   margin-right: 0.6em;
   padding: 0.3em 0.8em;
   background: #ffffffa6;
@@ -880,6 +882,7 @@ main[data-scene="5"] {
   transform: rotate(-6deg);
 }
 .reply span {
+  color: var(--muted);
   max-width: 23em;
   padding: 0.75rem 1.2rem 0.8rem;
   line-height: 1.42;
@@ -916,7 +919,7 @@ main[data-scene="5"] {
   position: absolute;
   inset: 0;
   content: "";
-  background: url("device.webp?v=587b025b19") center / contain no-repeat;
+  background: url("device.webp?v=2c7e3ed4e7") center / contain no-repeat;
   pointer-events: none;
 }
 /* A solid screen, so nothing shows through while two images cross-fade. */
